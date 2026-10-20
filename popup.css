@@ -1,0 +1,27 @@
+:root { color-scheme: light; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+* { box-sizing: border-box; }
+body { width: 320px; margin: 0; color: #19302d; background: #f4f8f6; }
+.popup { padding: 18px; }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.logo { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px; color: white; font-size: 20px; font-weight: 700; background: #187a63; }
+h1 { margin: 0; font-size: 17px; }
+p { margin: 2px 0 0; color: #71817d; font-size: 12px; }
+.switch { margin-left: auto; }
+.switch input { display: none; }
+.switch span { display: block; position: relative; width: 42px; height: 24px; border-radius: 20px; background: #b9c5c1; cursor: pointer; transition: .2s; }
+.switch span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: white; transition: .2s; }
+.switch input:checked + span { background: #187a63; }
+.switch input:checked + span::after { transform: translateX(18px); }
+.switch input:disabled + span { opacity: .45; cursor: not-allowed; }
+.card { padding: 14px; border: 1px solid #dce7e2; border-radius: 14px; background: white; }
+.label { margin-bottom: 7px; color: #71817d; font-size: 11px; }
+.domain-row { display: flex; align-items: center; gap: 8px; }
+.domain-row strong { overflow: hidden; flex: 1; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+button { border: 0; border-radius: 8px; padding: 7px 9px; font: inherit; font-size: 11px; cursor: pointer; }
+.secondary { color: #17634f; background: #e3f1ec; }
+.stats { display: flex; gap: 10px; margin-top: 12px; }
+.stats > div { flex: 1; padding: 11px 12px; border-radius: 12px; background: #e8f1ed; }
+.stats strong, .stats span { display: block; }
+.stats strong { font-size: 13px; }
+.stats span { margin-top: 3px; color: #71817d; font-size: 11px; }
+.hint { margin-top: 14px; line-height: 1.5; }

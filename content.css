@@ -1,0 +1,24 @@
+html[data-clean-page] [data-clean-page-hidden="true"] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+html[data-clean-page] iframe[src*="ad" i],
+html[data-clean-page] iframe[id*="ad" i],
+html[data-clean-page] iframe[name*="ad" i] {
+  display: none !important;
+}
+
+html[data-clean-page] vg-pause-ads,
+html[data-clean-page] app-gg-block,
+html[data-clean-page] dn-floatads,
+html[data-clean-page] .publicbox,
+html[data-clean-page] .player-side.player-right,
+html[data-clean-page] .app-download-block,
+html[data-clean-page] .use-coin-box,
+html[data-clean-page] #preloader,
+html[data-clean-page] .overlap,
+html[data-clean-page] .overlay-logo {
+  display: none !important;
+  pointer-events: none !important;
+}

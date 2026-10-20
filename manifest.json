@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "爱壹帆净页助手",
+  "version": "0.2.1",
+  "description": "专为 www.iyf.tv 设计，跳过视频插播广告并清理页面广告。",
+  "permissions": [
+    "storage",
+    "tabs",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "http://*.iyf.tv/*",
+    "https://*.iyf.tv/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "爱壹帆净页助手",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*.iyf.tv/*", "https://*.iyf.tv/*"],
+      "js": ["iyf-main.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["http://*.iyf.tv/*", "https://*.iyf.tv/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ad_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
