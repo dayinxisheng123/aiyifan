@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>爱壹帆净页助手</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <div class="logo">净</div>
+        <div>
+          <h1>爱壹帆净页助手</h1>
+          <p>支持 www.iyf.tv 和 www.kubb.tv</p>
+        </div>
+        <label class="switch" title="启用或暂停拦截">
+          <input id="enabled" type="checkbox" />
+          <span></span>
+        </label>
+      </header>
+      <section class="card">
+        <div id="site-label" class="label">当前网站</div>
+        <div class="domain-row">
+          <strong id="domain">读取中…</strong>
+        </div>
+      </section>
+      <section class="stats">
+        <div><strong id="status">读取中…</strong><span>状态</span></div>
+        <div><strong>MV3</strong><span>运行模式</span></div>
+      </section>
+      <p class="hint">若页面显示异常，可以点击顶部开关暂停拦截，再刷新页面。</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
