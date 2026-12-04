@@ -1,24 +1,41 @@
-# 爱壹帆净页助手
 
-一个基于 Chrome/Edge Manifest V3、支持 `www.iyf.tv` 和 `www.kubb.tv` 的广告清理插件。
+# Aiyifan Ad Blocker
 
-## 当前功能
+A lightweight browser extension based on Manifest V3 for Google Chrome and Microsoft Edge, designed to block ads and improve the viewing experience on `www.iyf.tv` and `www.kubb.tv`.
 
-- 使用 `declarativeNetRequest` 拦截常见广告网络请求。
-- 使用内容脚本隐藏常见广告容器、广告 iframe 和推广组件。
-- 针对爱壹帆和酷播播放页清空播放器广告队列，并在广告状态触发时恢复正片播放。
-- 扩展只在 `iyf.tv`、`kubb.tv` 域名及其子域名注入和拦截，在优酷等其他网站不生效。
-- 弹窗中可全局暂停/恢复。
-- 顶部开关可以全局暂停或恢复爱壹帆广告拦截。
-- 版本 0.3.1 增强了酷播播放器内部广告队列的清理，并让顶部开关立即同步到当前页面。
+## Features
 
-## 本地加载
+- Blocks common advertising network requests using `declarativeNetRequest`.
+- Hides common ad containers, advertising iframes, and promotional elements using content scripts.
+- Clears the video player's ad queue on Aiyifan and Kubb, and resumes normal video playback when an ad state is detected.
+- Runs exclusively on `iyf.tv`, `kubb.tv`, and their subdomains, without affecting Youku or other websites.
+- Supports global pause and resume controls through the extension popup.
+- Provides a master toggle to enable or disable Aiyifan ad blocking globally.
+- Version 0.3.1 improves internal ad queue removal for the Kubb player and synchronizes toggle changes with the current page immediately.
 
-1. 打开 Chrome 或 Edge 的扩展管理页：`chrome://extensions` 或 `edge://extensions`。
-2. 开启“开发者模式”。
-3. 选择“加载已解压的扩展”，选中本项目目录。
-4. 打开爱壹帆或酷播视频页，点击工具栏中的“爱壹帆净页助手”进行开关控制。
+## Supported Websites
 
-## 说明
+- https://www.iyf.tv
+- https://www.kubb.tv
 
-两个站点的播放器实现可能更新，站点逻辑需要随播放器内部结构变化维护；如果站点改成服务端拼接广告，浏览器端脚本无法从视频流中移除广告片段。
+## Supported Browsers
+
+- Google Chrome
+- Microsoft Edge
+
+## Installation
+
+1. Download or clone this repository.
+2. Open the browser's extension management page:
+   - Chrome: `chrome://extensions`
+   - Edge: `edge://extensions`
+3. Enable **Developer mode**.
+4. Click **Load unpacked**.
+5. Select the project directory.
+6. Open a video page on Aiyifan or Kubb and click the extension icon in the browser toolbar to manage ad blocking.
+
+## Notes
+
+The video player implementations of both websites may change over time. Site-specific logic may require updates to remain compatible with changes to the internal player structure.
+
+If advertisements are inserted directly into the video stream on the server side, browser-side scripts cannot remove those embedded ad segments.
